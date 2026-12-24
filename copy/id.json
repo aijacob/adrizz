@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 menit.\nLalu berhenti.",
+    "body": "Timer meja dengan satu tombol. Tanpa aplikasi, tanpa notifikasi.",
+    "note": "AED 189",
+    "cta": "Pesan sekarang",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Makan malam, dirinci",
+    "items": [
+      [
+        "Mikir mau masak apa",
+        "0 menit"
+      ],
+      [
+        "Antre di supermarket",
+        "0 menit"
+      ],
+      [
+        "Memotong",
+        "6 menit"
+      ],
+      [
+        "Memasak",
+        "16 menit"
+      ],
+      [
+        "Cuci piring",
+        "tak termasuk"
+      ]
+    ],
+    "total": [
+      "Total",
+      "22 menit"
+    ],
+    "body": "Bahan terukur untuk berdua, tiba sebelum jam 17.00.",
+    "cta": "Pesan boks pertama"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Yang keras\nkembali",
+    "body": "Earbud open-fit. 40 jam dengan casing.",
+    "cta": "Rilis 15 Januari"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Dibayar.\nBukan dihindari.",
+    "body": "mengirim faktur, lalu pengingatnya, untuk Anda.",
+    "doc": [
+      "Faktur 014",
+      "AED 3.200"
+    ],
+    "stamp": "Lunas",
+    "cta": "Faktur pertama gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Semua berawal dari\nsebutir kurma",
+    "body": "Kurma Sukkari, dikemas dengan tangan untuk iftar.",
+    "cta": "Boks Ramadan mulai AED 95"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hai. Ini si ficus."
+      ],
+      [
+        "in",
+        "Yang di belakang TV."
+      ],
+      [
+        "out",
+        "dapat nomorku dari mana?"
+      ],
+      [
+        "in",
+        "Hari ke-11. Tanpa air."
+      ],
+      [
+        "out",
+        "otw"
+      ]
+    ],
+    "headline": "Tanamanmu kini\nkirim pesan",
+    "body": "Sensor tanah yang memberi kabar sebelum daun rontok.",
+    "cta": "Kenalan dengan Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Rasanya\nsecerah pagi",
+    "body": "Soda jeruk darah. Buah, air, gelembung.",
+    "cta": "Sudah ada di kulkas"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Kantor\nbisa menunggu",
+    "body": "Pagi berkayak di pegunungan bersama pemandu. Pulang sebelum siang.",
+    "cta": "Tiap Sabtu, 06.00"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Dibuat untuk\ndibongkar",
+    "body": "Enam bagian. Semua bisa diganti.",
+    "items": [
+      "Tutup",
+      "Segel silikon",
+      "Cincin tuang",
+      "Dinding dalam",
+      "Badan luar",
+      "Alas"
+    ],
+    "cta": "Lihat suku cadang"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Iklan",
+    "masthead": "Harian Tidur Siang",
+    "headline": "Pria tidur\ndelapan jam",
+    "body": "Tak ada scrolling lewat tengah malam, kata tetangga. Sumber dekat bantal menyebutnya “segar” dan “ramah sebelum ngopi”.",
+    "side": [
+      "Jam weker pikirkan pensiun",
+      "Kedai kopi bertanya, ke mana dia?",
+      "Malam ini: gelap, berpeluang mimpi."
+    ],
+    "cta": "Kasur Ghafwa. 100 malam untuk memutuskan."
+  }
+}

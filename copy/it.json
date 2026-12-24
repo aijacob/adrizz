@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minuti.\nPoi basta.",
+    "body": "Un timer da scrivania con un solo tasto. Niente app, niente notifiche.",
+    "note": "189 AED",
+    "cta": "Ordinalo ora",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "La cena, voce per voce",
+    "items": [
+      [
+        "Decidere cosa cucinare",
+        "0 min"
+      ],
+      [
+        "Fila al supermercato",
+        "0 min"
+      ],
+      [
+        "Tagliare",
+        "6 min"
+      ],
+      [
+        "Cucinare",
+        "16 min"
+      ],
+      [
+        "Lavare i piatti",
+        "non incluso"
+      ]
+    ],
+    "total": [
+      "Totale",
+      "22 min"
+    ],
+    "body": "Ingredienti dosati per due, a casa entro le 17.",
+    "cta": "Ordina la prima box"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Il volume\nè tornato",
+    "body": "Auricolari aperti. 40 ore con la custodia.",
+    "cta": "Esce il 15 gennaio"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Fatti pagare.\nNiente fantasmi.",
+    "body": "manda la fattura e poi i solleciti, al posto tuo.",
+    "doc": [
+      "Fattura 014",
+      "3.200 AED"
+    ],
+    "stamp": "Pagata",
+    "cta": "La prima è gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Tutto inizia\ncon un dattero",
+    "body": "Datteri Sukkari, confezionati a mano per l’iftar.",
+    "cta": "Box Ramadan da 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Ciao. Sono il ficus."
+      ],
+      [
+        "in",
+        "Quello dietro la TV."
+      ],
+      [
+        "out",
+        "come hai avuto il mio numero?"
+      ],
+      [
+        "in",
+        "Giorno 11. Niente acqua."
+      ],
+      [
+        "out",
+        "arrivo"
+      ]
+    ],
+    "headline": "La tua pianta\nora ti scrive",
+    "body": "Un sensore per il terreno che ti avvisa prima che cadano le foglie.",
+    "cta": "Scopri Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Sa di\nsole",
+    "body": "Soda all’arancia rossa. Frutta, acqua, bollicine.",
+    "cta": "Già in frigo"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "L’ufficio\npuò aspettare",
+    "body": "Mattine in kayak con guida tra i monti. Di ritorno per pranzo.",
+    "cta": "Il sabato alle 6"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Fatto per\nessere smontato",
+    "body": "Sei pezzi. Tutti sostituibili.",
+    "items": [
+      "Coperchio",
+      "Guarnizione",
+      "Anello salvagoccia",
+      "Parete interna",
+      "Guscio esterno",
+      "Base"
+    ],
+    "cta": "Vedi i ricambi"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Pubblicità",
+    "masthead": "Il Pisolino",
+    "headline": "Uomo dorme\notto ore",
+    "body": "Nessuno scroll dopo mezzanotte, dicono i vicini. Fonti vicine al cuscino lo descrivono «riposato» e «gentile prima del caffè».",
+    "side": [
+      "La sveglia pensa alla pensione",
+      "Il bar sotto casa chiede dove sia finito.",
+      "Stanotte: buio, sogni probabili."
+    ],
+    "cta": "Materassi Ghafwa. 100 notti per decidere."
+  }
+}

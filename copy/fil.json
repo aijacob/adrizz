@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minuto.\nTapos, tigil.",
+    "body": "Desk timer na iisa ang button. Walang app, walang notification.",
+    "note": "AED 189",
+    "cta": "Umorder na",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Hapunan ngayon, nakalista",
+    "items": [
+      [
+        "Pag-iisip ng lulutuin",
+        "0 min"
+      ],
+      [
+        "Pila sa supermarket",
+        "0 min"
+      ],
+      [
+        "Paghiwa",
+        "6 min"
+      ],
+      [
+        "Pagluluto",
+        "16 min"
+      ],
+      [
+        "Paghugas ng pinggan",
+        "hindi kasama"
+      ]
+    ],
+    "total": [
+      "Kabuuan",
+      "22 min"
+    ],
+    "body": "Sukat na sangkap para sa dalawa, hatid bago mag-5 pm.",
+    "cta": "Kunin ang unang box"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Balik ang\nlakas",
+    "body": "Open-fit na earbuds. 40 oras kasama ang case.",
+    "cta": "Labas sa Enero 15"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Bayad ka na.\nWalang taguan.",
+    "body": "ang magpapadala ng invoice, pati ng paalala. Para sa iyo.",
+    "doc": [
+      "Invoice 014",
+      "AED 3,200"
+    ],
+    "stamp": "Bayad na",
+    "cta": "Libre ang una mong invoice"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Nagsisimula sa\nisang datiles",
+    "body": "Sukkari dates, binalot sa kamay para sa iftar.",
+    "cta": "Ramadan box mula AED 95"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hi. Ako 'yung ficus."
+      ],
+      [
+        "in",
+        "'Yung nasa likod ng TV."
+      ],
+      [
+        "out",
+        "paano mo nakuha number ko?"
+      ],
+      [
+        "in",
+        "Ika-11 araw. Walang tubig."
+      ],
+      [
+        "out",
+        "papunta na"
+      ]
+    ],
+    "headline": "Nagte-text na\nang halaman mo",
+    "body": "Sensor sa lupa na magsasabi bago malagas ang mga dahon.",
+    "cta": "Kilalanin si Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Lasang\ntag-araw",
+    "body": "Blood orange soda. Prutas, tubig, bula.",
+    "cta": "Nasa ref na"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Makakahintay\nang opisina",
+    "body": "Kayak sa kabundukan kasama ang gabay. Balik bago mananghali.",
+    "cta": "Tuwing Sabado, 6 am"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Ginawa para\nmakalas",
+    "body": "Anim na bahagi. Napapalitan lahat.",
+    "items": [
+      "Takip",
+      "Silicone seal",
+      "Singsing sa buhos",
+      "Panloob na dingding",
+      "Panlabas na balat",
+      "Ilalim"
+    ],
+    "cta": "Tingnan ang mga piyesa"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Patalastas",
+    "masthead": "Ang Arawang Idlip",
+    "headline": "Lalaki, natulog\nnang walong oras",
+    "body": "Walang nag-scroll pagkatapos ng hatinggabi, ayon sa mga kapitbahay. Sabi ng mga malapit sa unan, “maaliwalas” siya “kahit wala pang kape”.",
+    "side": [
+      "Alarm clock, balak nang magretiro",
+      "Tanong ng kapihan sa kanto, nasaan na siya.",
+      "Mamayang gabi: madilim, may tsansang managinip."
+    ],
+    "cta": "Kutson ng Ghafwa. 100 gabi para magpasya."
+  }
+}

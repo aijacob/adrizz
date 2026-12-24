@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 分钟。\n然后停下。",
+    "body": "只有一个按钮的桌面计时器。没有 App，没有通知。",
+    "note": "AED 189",
+    "cta": "立即订购",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "今晚明细",
+    "items": [
+      [
+        "想吃什么",
+        "0 分钟"
+      ],
+      [
+        "超市排队",
+        "0 分钟"
+      ],
+      [
+        "切菜",
+        "6 分钟"
+      ],
+      [
+        "烹饪",
+        "16 分钟"
+      ],
+      [
+        "洗碗",
+        "不含"
+      ]
+    ],
+    "total": [
+      "合计",
+      "22 分钟"
+    ],
+    "body": "两人份定量食材，下午 5 点前送达。",
+    "cta": "订购第一盒"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "大声\n回来了",
+    "body": "开放式耳机。配充电盒可用 40 小时。",
+    "cta": "1 月 15 日发售"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "钱到账。\n不玩消失。",
+    "body": "替你发账单，再替你催款。",
+    "doc": [
+      "账单 014",
+      "AED 3,200"
+    ],
+    "stamp": "已付款",
+    "cta": "首张账单免费"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "一切从\n一颗椰枣开始",
+    "body": "Sukkari 椰枣，为开斋饭手工装盒。",
+    "cta": "斋月礼盒 AED 95 起"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "嗨，我是那盆榕树。"
+      ],
+      [
+        "in",
+        "电视后面那盆。"
+      ],
+      [
+        "out",
+        "你怎么有我号码？"
+      ],
+      [
+        "in",
+        "第 11 天。没水。"
+      ],
+      [
+        "out",
+        "马上到"
+      ]
+    ],
+    "headline": "你的植物\n会发消息了",
+    "body": "土壤传感器，在叶子掉落前提醒你。",
+    "cta": "认识 Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "喝起来\n像晴天",
+    "body": "血橙汽水。水果、水、气泡。",
+    "cta": "冰柜有售"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "工作\n可以等等",
+    "body": "山间皮划艇晨游，有向导带队，午饭前返回。",
+    "cta": "每周六 早 6 点"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "生来\n就能拆",
+    "body": "六个零件，每一个都能更换。",
+    "items": [
+      "杯盖",
+      "硅胶密封圈",
+      "出水环",
+      "内胆",
+      "外壳",
+      "底座"
+    ],
+    "cta": "查看配件"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "广告",
+    "masthead": "瞌睡日报",
+    "headline": "男子睡足\n八小时",
+    "body": "邻居称午夜后未见其刷手机。接近枕头的消息人士形容他“精神饱满”，“没喝咖啡也很和气”。",
+    "side": [
+      "闹钟考虑提前退休",
+      "街角咖啡店在问：他去哪儿了？",
+      "今夜：天黑，有梦。"
+    ],
+    "cta": "Ghafwa 床垫。100 晚慢慢决定。"
+  }
+}

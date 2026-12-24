@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 Minuten.\nDann Schluss.",
+    "body": "Ein Tischtimer mit einem Knopf. Keine App, keine Mitteilungen.",
+    "note": "189 AED",
+    "cta": "Jetzt bestellen",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Heute Abend, aufgelistet",
+    "items": [
+      [
+        "Überlegen, was es gibt",
+        "0 Min"
+      ],
+      [
+        "Schlange im Supermarkt",
+        "0 Min"
+      ],
+      [
+        "Schneiden",
+        "6 Min"
+      ],
+      [
+        "Kochen",
+        "16 Min"
+      ],
+      [
+        "Abwasch",
+        "nicht dabei"
+      ]
+    ],
+    "total": [
+      "Summe",
+      "22 Min"
+    ],
+    "body": "Abgemessene Zutaten für zwei, geliefert bis 17 Uhr.",
+    "cta": "Erste Box bestellen"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Laut ist\nzurück",
+    "body": "Offene Ohrhörer. 40 Stunden mit Ladecase.",
+    "cta": "Ab 15. Januar"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Geld kommt.\nAusreden nicht.",
+    "body": "verschickt die Rechnung und danach die Mahnung. Für dich.",
+    "doc": [
+      "Rechnung 014",
+      "3.200 AED"
+    ],
+    "stamp": "Bezahlt",
+    "cta": "Die erste ist gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Es beginnt mit\neiner Dattel",
+    "body": "Sukkari-Datteln, von Hand verpackt für den Iftar.",
+    "cta": "Ramadan-Boxen ab 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hi. Hier ist der Ficus."
+      ],
+      [
+        "in",
+        "Der hinterm Fernseher."
+      ],
+      [
+        "out",
+        "woher hast du meine Nummer?"
+      ],
+      [
+        "in",
+        "Tag 11. Kein Wasser."
+      ],
+      [
+        "out",
+        "bin unterwegs"
+      ]
+    ],
+    "headline": "Deine Pflanze\nschreibt jetzt",
+    "body": "Ein Bodensensor, der sich meldet, bevor die Blätter fallen.",
+    "cta": "Nabta kennenlernen"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Schmeckt nach\nSonne",
+    "body": "Blutorangen-Limo. Frucht, Wasser, Bläschen.",
+    "cta": "Jetzt im Kühlregal"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Das Büro\nkann warten",
+    "body": "Geführte Kajakmorgen in den Bergen. Mittags wieder zurück.",
+    "cta": "Samstags, 6 Uhr"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Gebaut zum\nZerlegen",
+    "body": "Sechs Teile. Jedes ist austauschbar.",
+    "items": [
+      "Deckel",
+      "Silikondichtung",
+      "Ausgießring",
+      "Innenwand",
+      "Außenhülle",
+      "Boden"
+    ],
+    "cta": "Ersatzteile ansehen"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Anzeige",
+    "masthead": "Das Tägliche Nickerchen",
+    "headline": "Mann schläft\nacht Stunden",
+    "body": "Kein Scrollen nach Mitternacht, berichten Nachbarn. Kissennahe Kreise beschreiben ihn als „ausgeruht“ und „nett vor dem Kaffee“.",
+    "side": [
+      "Wecker denkt an die Rente",
+      "Das Café an der Ecke fragt, wo er bleibt.",
+      "Heute Nacht: dunkel, Träume möglich."
+    ],
+    "cta": "Ghafwa Matratzen. 100 Nächte zum Entscheiden."
+  }
+}

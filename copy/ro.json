@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 de minute.\nApoi stop.",
+    "body": "Un cronometru de birou cu un singur buton. Fără aplicație, fără notificări.",
+    "note": "189 AED",
+    "cta": "Comandă acum",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Cina, pe puncte",
+    "items": [
+      [
+        "Să hotărăști ce gătești",
+        "0 min"
+      ],
+      [
+        "Coada la supermarket",
+        "0 min"
+      ],
+      [
+        "Tăiat",
+        "6 min"
+      ],
+      [
+        "Gătit",
+        "16 min"
+      ],
+      [
+        "Spălat vase",
+        "nu e inclus"
+      ]
+    ],
+    "total": [
+      "Total",
+      "22 min"
+    ],
+    "body": "Ingrediente măsurate pentru doi, livrate până la 17.",
+    "cta": "Comandă prima cutie"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Zgomotul\ns-a întors",
+    "body": "Căști deschise. 40 de ore cu carcasa.",
+    "cta": "Din 15 ianuarie"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Îți iei banii.\nFără scuze.",
+    "body": "trimite factura, apoi și reamintirile, în locul tău.",
+    "doc": [
+      "Factura 014",
+      "3.200 AED"
+    ],
+    "stamp": "Achitată",
+    "cta": "Prima e gratuită"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Totul începe\ncu o curmală",
+    "body": "Curmale Sukkari, ambalate manual pentru iftar.",
+    "cta": "Cutii de Ramadan de la 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Salut. Sunt ficusul."
+      ],
+      [
+        "in",
+        "Cel din spatele televizorului."
+      ],
+      [
+        "out",
+        "de unde ai numărul meu?"
+      ],
+      [
+        "in",
+        "Ziua 11. Fără apă."
+      ],
+      [
+        "out",
+        "vin acum"
+      ]
+    ],
+    "headline": "Planta ta\nîți dă mesaj",
+    "body": "Un senzor de sol care te anunță înainte să cadă frunzele.",
+    "cta": "Descoperă Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Are gust\nde soare",
+    "body": "Suc de portocale roșii. Fructe, apă, bule.",
+    "cta": "Acum la rece"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Biroul\npoate aștepta",
+    "body": "Dimineți cu caiacul în munți, cu ghid. Înapoi până la prânz.",
+    "cta": "Sâmbăta, ora 6"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Făcut să fie\ndesfăcut",
+    "body": "Șase piese. Toate se pot înlocui.",
+    "items": [
+      "Capac",
+      "Garnitură de silicon",
+      "Inel de turnare",
+      "Perete interior",
+      "Carcasă exterioară",
+      "Bază"
+    ],
+    "cta": "Vezi piesele"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Publicitate",
+    "masthead": "Moțăiala Zilnică",
+    "headline": "Un bărbat doarme\nopt ore",
+    "body": "Fără scroll după miezul nopții, spun vecinii. Surse apropiate pernei îl descriu drept „odihnit” și „amabil înainte de cafea”.",
+    "side": [
+      "Ceasul se gândește la pensie",
+      "Cafeneaua din colț întreabă unde a dispărut.",
+      "La noapte: întuneric, posibile vise."
+    ],
+    "cta": "Saltele Ghafwa. 100 de nopți ca să decizi."
+  }
+}

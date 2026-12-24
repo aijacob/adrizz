@@ -1,0 +1,63 @@
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#0b0b0b,#f6f6f6);--soft:light-dark(#5c5c5c,#a9a9a9);--line:light-dark(#dcdcdc,#333);--fill:light-dark(#f1f1f1,#1f1f1f);--hot:light-dark(#d8231b,#ff6a55)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 "Familjen Grotesk",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1360px;margin:auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(36px,6.4vw,84px);line-height:.96;letter-spacing:-.045em;font-weight:700;margin:clamp(22px,4vw,48px) 0 14px;text-wrap:balance}
+.lead{font-size:clamp(17px,1.5vw,20px);max-width:56ch;margin:0 0 22px;color:var(--soft)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+body::before{content:"";position:fixed;z-index:6;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg)}
+.ctl{display:flex;gap:10px;align-items:center}
+.scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px;padding:0 15px;border-radius:8px;flex:none}
+button:hover{background:var(--fill)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.names{display:flex;flex-wrap:wrap;gap:0 clamp(2px,.5vw,8px);margin:0 -10px 18px}.names button{padding:0 10px;font-size:clamp(17px,1.7vw,22px);line-height:1.3;border-radius:6px}.pick{display:flex;align-items:center;gap:10px;flex:1}select{font:inherit;font-size:16px;color:inherit;background:var(--fill);border:0;border-radius:8px;height:44px;padding:0 12px;max-width:100%}.fmt{display:flex;background:var(--fill);border-radius:8px;flex:none}
+.wall{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:clamp(14px,2.4vw,34px) clamp(12px,2vw,28px);padding-block:clamp(16px,2.4vw,32px) 64px}
+.ad{display:block;width:100%;padding:0;border-radius:0;text-align:start;min-height:0}.ad:hover{background:none}
+.ad img,.big img{display:block;width:100%;height:auto;background:var(--fill)}img:not([src]){opacity:0}.ad .f{overflow:hidden;display:block;background:var(--fill)}.ad img{transition:transform .35s}.ad:hover img{transform:scale(1.018)}
+.ad b{display:block;font-size:18px;line-height:1.25;margin-top:11px;letter-spacing:-.01em}.ad small{display:block;font-size:14px;line-height:1.4;color:var(--soft)}
+@media(max-width:560px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}.ad small{display:none}.ad b{font-size:15px;margin-top:7px}.pick span{display:none}select{width:100%}.fmt button{padding:0 11px;font-size:15px}.names{display:none}}
+.next{border-top:1px solid var(--line);padding-block:clamp(28px,4vw,56px)}.next .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 48px}
+h2{font-size:clamp(24px,2.6vw,34px);line-height:1.08;letter-spacing:-.03em;margin:0 0 10px}.next p{margin:0;max-width:52ch}.fine{color:var(--soft);font-size:14px;padding-bottom:40px}
+dialog{border:0;padding:0;color:var(--ink);background:var(--bg);width:min(1120px,100vw);max-width:100vw;max-height:100dvh;overflow:auto}
+dialog::backdrop{background:#000c}.d{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:0}
+.big{background:var(--fill);display:grid;place-items:center;padding:20px}.big img{max-height:82dvh;width:auto;max-width:100%}
+.txt{padding:22px clamp(18px,3vw,38px) 30px;display:flex;flex-direction:column;gap:14px}.txt p{margin:0}.top{display:flex;justify-content:flex-end;gap:2px;margin-inline-end:-10px}
+.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));grid-auto-rows:max-content;gap:10px 8px;max-height:min(46dvh,430px);overflow-y:auto;padding:5px;margin-inline:-5px}.lg span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lg button{padding:0;border-radius:0;min-height:0;font-size:13px;line-height:1.7;text-align:center}.lg button:hover{background:none}.lg img{display:block;width:100%;height:auto;background:var(--fill)}.lg button[aria-pressed=true]{background:none;color:var(--ink)}.lg button[aria-pressed=true] img{outline:3px solid var(--hot);outline-offset:2px}
+.pr{background:var(--fill);padding:14px 16px;border-radius:8px;overflow-wrap:anywhere}.cp{background:var(--ink);color:var(--bg);align-self:start}.cp:hover{background:var(--hot);color:var(--bg)}
+@media(max-width:760px){dialog{height:100dvh;margin:0}.d{grid-template-columns:minmax(0,1fr)}.big{padding:0;order:2}.big img{max-height:none;width:100%}.txt{display:contents}.txt>*{margin-inline:16px}.top{order:0;position:sticky;top:0;background:var(--bg);margin:0!important;padding:4px 6px;padding-top:calc(4px + env(safe-area-inset-top,0px))}.txt h2{order:3;margin:18px 16px 4px}.txt .lk{order:4}.lg{order:5;margin-block:16px;max-height:none}.pr{order:6}.cp{order:7;margin-block:12px 40px}}
+@media(prefers-reduced-motion:reduce){.ad img{transition:none}}
+</style>
+<div class="w"><h1>Ten ad styles in 35 languages</h1>
+<p class="lead">Pick a language and the whole wall changes, typefaces and reading direction included. Open any ad to see it in all 35, with a prompt you can hand to a coding agent.</p><div class="names" id="langs" role="group" aria-label="Language"></div></div>
+<div class="bar"><div class="w ctl"><label class="pick" for="sel"><span>Language</span><select id="sel"></select></label><div class="fmt" id="fmt" role="group" aria-label="Format"><button id="f-feed" data-f="feed" aria-pressed="true">Feed 4:5</button><button id="f-story" data-f="story" aria-pressed="false">Story 9:16</button></div></div></div>
+<p class="w" id="msg" role="status" style="margin-block:0"></p><main class="w wall" id="wall"></main>
+<section class="next"><div class="w"><div><h2>What every ad is checked for</h2><p>Copy that is cut off, too small, too faint, on top of the picture or on top of other copy. Anything in the zones Stories cover. Any letter the bundled typeface cannot draw.</p></div><div><h2>What flips, and what does not</h2><p>Arabic, Urdu, Persian and Hebrew ads are laid out right to left, characters and chat bubbles included. The Swiss dial stays put, because clocks run the same way in every language.</p></div><div><h2>Your product in the picture</h2><p>Eight of the ten styles take your own product image in place of the drawing. Swiss dial and Silkscreen travel keep theirs.</p></div></div></section>
+<p class="w fine">Every brand, product, price and news story here is invented for the demos. The translations have not been checked by native speakers yet.</p>
+<dialog id="dlg" aria-labelledby="dn"><div class="d"><div class="big"><img id="di" alt=""></div><div class="txt"><div class="top"><button id="prev" aria-label="Previous style">Previous</button><button id="nxt" aria-label="Next style">Next</button><button id="cls">Close</button></div><h2 id="dn"></h2><div class="lk"><p id="dl"></p><p id="ds" style="color:var(--soft);margin-top:8px"></p></div><div class="lg" id="dg"></div><p class="pr" id="dp"></p><button class="cp" id="cp">Copy prompt</button></div></div></dialog>
+<script>{
+const D=__DATA__,L=D.L;
+const $=i=>document.getElementById(i);let lang='en',fmt='feed',cur=0;
+try{const s=JSON.parse(localStorage.getItem('adrizz')||'{}');if(L[s.lang])lang=s.lang;if(s.fmt==='story')fmt='story'}catch{}
+const P={},pack=n=>P[n]??=fetch(`pack/${n}.json`).then(r=>{if(!r.ok)throw r;return r.json()}).catch(()=>{delete P[n];$('msg').textContent='Some images did not load. Check your connection and pick the language again.';return {}});
+const put=async(im,id)=>{const k=lang+'-'+fmt;im.dataset.k=k+id;const d=await pack(k);if(im.dataset.k===k+id&&d[id])im.src=d[id]},dim=(im,f=fmt)=>{im.width=f==='feed'?760:640;im.height=f==='feed'?950:1138};
+$('sel').innerHTML=Object.entries(L).map(([k,v])=>`<option value="${k}">${v[0]===v[1]?v[0]:v[0]+' ('+v[1]+')'}</option>`).join('');$('sel').onchange=e=>{lang=e.target.value;draw()};
+$('langs').innerHTML=Object.entries(L).map(([k,v])=>`<button id="l-${k}" data-l="${k}" lang="${k}" title="${v[1]}">${v[0]}</button>`).join('');
+$('wall').innerHTML=D.S.map((s,i)=>`<button class="ad" id="a-${s.id}" data-i="${i}"><span class="f"><img ${i>3?'loading="lazy"':''} decoding="async"></span><b>${s.name}</b><small>${s.suits}</small></button>`).join('');
+const alt=(s,l=lang)=>`${s.name} ad in ${L[l][1]}: ${D.C[l][s.id]}`;
+function draw(){$('sel').value=lang;$('msg').textContent='';document.querySelectorAll('.ad').forEach(b=>{const s=D.S[b.dataset.i],im=b.querySelector('img');dim(im);put(im,s.id);im.alt=alt(s)});
+document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===fmt));
+try{localStorage.setItem('adrizz',JSON.stringify({lang,fmt}))}catch{}if($('dlg').open)show()}
+const prompt=s=>`Use AdRizz to make a "${s.name}" ad for [your product link], in ${L[lang][1]}, as a feed post and a story.`;
+function show(){const s=D.S[cur],im=$('di');dim(im);im.removeAttribute('src');put(im,s.id);im.alt=alt(s);$('dn').textContent=s.name;$('dl').textContent=s.look;$('ds').textContent='Good for: '+s.suits;$('dp').textContent=prompt(s);$('cp').textContent='Copy prompt';
+$('dg').innerHTML=Object.entries(L).map(([k,v])=>`<button data-l="${k}" aria-pressed="${k===lang}" aria-label="${v[1]}"><img data-t="${k}" width="180" height="225" alt=""><span lang="${k}">${v[0]}</span></button>`).join('');pack('t-'+s.id).then(d=>{if(D.S[cur]===s)document.querySelectorAll('[data-t]').forEach(im=>{if(d[im.dataset.t])im.src=d[im.dataset.t]})})}
+function open(i){cur=(i+D.S.length)%D.S.length;show();if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0;history.replaceState(null,'','#'+D.S[cur].id)}
+document.addEventListener('click',e=>{const l=e.target.closest('[data-l]'),f=e.target.closest('[data-f]'),a=e.target.closest('.ad');if(l){lang=l.dataset.l;draw()}else if(f){fmt=f.dataset.f;draw()}else if(a)open(+a.dataset.i);else if(e.target===$('dlg'))$('dlg').close()});
+$('prev').onclick=()=>open(cur-1);$('nxt').onclick=()=>open(cur+1);$('cls').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('close',()=>{history.replaceState(null,'',location.pathname+location.search);$('a-'+D.S[cur].id)?.focus({preventScroll:true})});
+$('dlg').addEventListener('keydown',e=>{if(e.key==='ArrowRight')open(cur+1);if(e.key==='ArrowLeft')open(cur-1)});
+$('cp').onclick=async()=>{const t=prompt(D.S[cur]);try{await navigator.clipboard.writeText(t);$('cp').textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents($('dp'));getSelection().removeAllRanges();getSelection().addRange(r);$('cp').textContent='Selected, now copy it'}};
+const go=()=>{const i=D.S.findIndex(s=>'#'+s.id===location.hash);if(i>=0)open(i)};addEventListener('hashchange',go);draw();go();
+}</script>

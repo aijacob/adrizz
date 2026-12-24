@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 dakika.\nSonra dur.",
+    "body": "Tek düğmeli masa zamanlayıcısı. Uygulama yok, bildirim yok.",
+    "note": "189 AED",
+    "cta": "Hemen sipariş ver",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Bu akşam, kalem kalem",
+    "items": [
+      [
+        "Ne pişirsem derdi",
+        "0 dk"
+      ],
+      [
+        "Market kuyruğu",
+        "0 dk"
+      ],
+      [
+        "Doğrama",
+        "6 dk"
+      ],
+      [
+        "Pişirme",
+        "16 dk"
+      ],
+      [
+        "Bulaşık",
+        "dahil değil"
+      ]
+    ],
+    "total": [
+      "Toplam",
+      "22 dk"
+    ],
+    "body": "İki kişilik ölçülü malzeme, saat 17.00’den önce kapında.",
+    "cta": "İlk kutunu al"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Gürültü\ngeri döndü",
+    "body": "Açık tasarımlı kulaklık. Kutusuyla 40 saat.",
+    "cta": "15 Ocak’ta çıkıyor"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Paranı al.\nBahane alma.",
+    "body": "faturayı da hatırlatmayı da senin yerine gönderir.",
+    "doc": [
+      "Fatura 014",
+      "3.200 AED"
+    ],
+    "stamp": "Ödendi",
+    "cta": "İlk fatura ücretsiz"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Her şey bir\nhurmayla başlar",
+    "body": "İftar için elle paketlenmiş Sukkari hurmaları.",
+    "cta": "Ramazan kutuları 95 AED’den"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Selam. Ben kauçuk."
+      ],
+      [
+        "in",
+        "Televizyonun arkasındaki."
+      ],
+      [
+        "out",
+        "numaramı nereden buldun?"
+      ],
+      [
+        "in",
+        "11. gün. Su yok."
+      ],
+      [
+        "out",
+        "geliyorum"
+      ]
+    ],
+    "headline": "Bitkin artık\nmesaj atıyor",
+    "body": "Yapraklar dökülmeden haber veren toprak sensörü.",
+    "cta": "Nabta ile tanış"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Tadı\ngüneş gibi",
+    "body": "Kan portakallı soda. Meyve, su, kabarcık.",
+    "cta": "Şimdi dolaplarda"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Ofis\nbekleyebilir",
+    "body": "Dağların arasında rehberli kano sabahları. Öğlene evdesin.",
+    "cta": "Cumartesi, 06.00"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Sökülmek için\nyapıldı",
+    "body": "Altı parça. Hepsi değiştirilebilir.",
+    "items": [
+      "Kapak",
+      "Silikon conta",
+      "Akış halkası",
+      "İç duvar",
+      "Dış gövde",
+      "Taban"
+    ],
+    "cta": "Yedek parçaları gör"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Reklam",
+    "masthead": "Günlük Şekerleme",
+    "headline": "Adam sekiz saat\nuyudu",
+    "body": "Komşulara göre gece yarısından sonra ekran kaydırılmadı. Yastığa yakın kaynaklar onu “dinlenmiş” ve “kahveden önce bile sevimli” buluyor.",
+    "side": [
+      "Çalar saat emekliliği düşünüyor",
+      "Köşedeki kahveci nereye kayboldu diye soruyor.",
+      "Bu gece: karanlık, yer yer rüya."
+    ],
+    "cta": "Ghafwa yataklar. Karar için 100 gece."
+  }
+}

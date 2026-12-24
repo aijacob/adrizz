@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minutes.\nThen stop.",
+    "body": "A desk timer with one button. No app, no streaks, no notifications.",
+    "note": "AED 189",
+    "cta": "Order yours",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Tonight, itemised",
+    "items": [
+      [
+        "Deciding what to cook",
+        "0 min"
+      ],
+      [
+        "Supermarket queue",
+        "0 min"
+      ],
+      [
+        "Chopping",
+        "6 min"
+      ],
+      [
+        "Cooking",
+        "16 min"
+      ],
+      [
+        "Doing the dishes",
+        "not incl."
+      ]
+    ],
+    "total": [
+      "Total",
+      "22 min"
+    ],
+    "body": "Measured ingredients for two, delivered by 5 pm.",
+    "cta": "Get your first box"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Loud\nis back",
+    "body": "Open-fit earbuds. 40 hours with the case.",
+    "cta": "Drops 15 January"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Get paid.\nNot ghosted.",
+    "body": "sends the invoice, then the reminders, so you don’t have to.",
+    "doc": [
+      "Invoice 014",
+      "AED 3,200"
+    ],
+    "stamp": "Paid",
+    "cta": "Send your first one free"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "It begins with\none date",
+    "body": "Sukkari dates, packed by hand for iftar.",
+    "cta": "Ramadan boxes from AED 95"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hi. It’s the ficus."
+      ],
+      [
+        "in",
+        "The one behind the TV."
+      ],
+      [
+        "out",
+        "how did you get this number"
+      ],
+      [
+        "in",
+        "Day 11. No water."
+      ],
+      [
+        "out",
+        "on my way"
+      ]
+    ],
+    "headline": "Your plant\ncan text now",
+    "body": "A soil sensor that messages you before the leaves drop.",
+    "cta": "Meet Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Tastes like\nit was sunny",
+    "body": "Blood orange soda. Fruit, water, bubbles.",
+    "cta": "In fridges now"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "The desk\ncan wait",
+    "body": "Guided kayak mornings in the mountains. Back by lunch.",
+    "cta": "Saturdays, 6 am"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Built to\ncome apart",
+    "body": "Six parts. Each one can be replaced.",
+    "items": [
+      "Lid",
+      "Silicone seal",
+      "Pour ring",
+      "Inner wall",
+      "Outer shell",
+      "Base"
+    ],
+    "cta": "See the spare parts"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Advertisement",
+    "masthead": "The Daily Snooze",
+    "headline": "Man sleeps\neight hours",
+    "body": "Neighbours report no scrolling after midnight. Sources close to the pillow describe him as “rested” and “pleasant before coffee”.",
+    "side": [
+      "Alarm clock considers early retirement",
+      "The local coffee shop asks where he went.",
+      "Tonight: dark, with a chance of dreams."
+    ],
+    "cta": "Ghafwa mattresses. 100 nights to decide."
+  }
+}

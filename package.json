@@ -1,0 +1,46 @@
+{
+  "name": "adrizz",
+  "version": "0.3.0",
+  "description": "Ad styles your coding agent can render entirely in code, in 35 languages.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Athul Iyju Jacob",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aijacob/adrizz.git"
+  },
+  "keywords": [
+    "ads",
+    "ad-creative",
+    "design",
+    "rtl",
+    "arabic",
+    "multilingual",
+    "playwright",
+    "agent-skill"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "adrizz": "render.mjs"
+  },
+  "files": [
+    "render.mjs",
+    "lib",
+    "styles",
+    "copy",
+    "SKILL.md"
+  ],
+  "scripts": {
+    "render": "node render.mjs",
+    "test": "node --test test/*.test.mjs",
+    "gallery": "node scripts/gallery.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}
