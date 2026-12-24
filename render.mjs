@@ -7,7 +7,7 @@ import path from 'node:path';
 import { chromium } from 'playwright';
 import { fetchFonts, font } from './lib/fonts.mjs';
 import { problems, readBrief } from './lib/brief.mjs';
-import { addInk, fitPage, checkPage, checkContrast } from './lib/page.mjs';
+import { addInk, fitPage, checkPage, checkContrast, preparePicture } from './lib/page.mjs';
 import { LANGS, METRICS } from './lib/langs.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -77,7 +77,7 @@ async function main() {
     let ratio = 1;
     if (art) {
       const p = await ctx.newPage();
-      try { ratio = await p.evaluate(async src => { const i = new Image(); i.src = src; await i.decode(); return (i.naturalWidth || 1) / (i.naturalHeight || 1); }, art); } catch { throw new Error(`The picture could not be opened as an image: ${artFile}`); } finally { await p.close(); }
+      try { ({ art, ratio } = await p.evaluate(preparePicture, art)); } catch { throw new Error(`The picture could not be opened as an image: ${artFile}`); } finally { await p.close(); }
     }
     const one = async ({ id, lang, size, t }) => {
       const { w, h, st, sb, safe } = SIZES[size], { script, rtl, metrics } = LANGS[lang], M = { ...METRICS[script], ...metrics }, T = {}, faces = new Set(), name = `${id}.${lang}.${size}`;

@@ -30,17 +30,21 @@
     "lib",
     "styles",
     "copy",
+    "examples",
     "SKILL.md"
   ],
   "scripts": {
     "render": "node render.mjs",
     "test": "node --test test/*.test.mjs",
-    "gallery": "node scripts/gallery.mjs"
+    "gallery": "node scripts/gallery.mjs",
+    "pictures": "node scripts/readme-art.mjs"
   },
   "dependencies": {
     "playwright": "^1.60.0"
   },
   "devDependencies": {
     "sharp": "^0.34.0"
-  }
+  },
+  "homepage": "https://aijacob.github.io/adrizz/",
+  "bugs": "https://github.com/aijacob/adrizz/issues"
 }

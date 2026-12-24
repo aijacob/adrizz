@@ -1,6 +1,6 @@
 // Builds the gallery site from rendered demo ads:  node render.mjs && node scripts/gallery.mjs
-// --cover also redraws the README picture. --fragment leaves out the document wrapper, for hosts that add their own.
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, existsSync } from 'node:fs';
+// --fragment leaves out the document wrapper, for hosts that add their own.
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, rmSync, existsSync, copyFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -17,15 +17,11 @@ const web = async (p, width, quality) => 'data:image/webp;base64,' + (await shar
 rmSync(site, { recursive: true, force: true }); mkdirSync(path.join(site, 'pack'), { recursive: true });
 for (const l of langs) for (const f of ['feed', 'story']) writeFileSync(path.join(site, 'pack', `${l}-${f}.json`), JSON.stringify(Object.fromEntries(await Promise.all(ids.map(async i => [i, await web(shot(i, l, f), f === 'feed' ? 760 : 640, 80)])))));
 for (const i of ids) writeFileSync(path.join(site, 'pack', `t-${i}.json`), JSON.stringify(Object.fromEntries(await Promise.all(langs.map(async l => [l, await web(shot(i, l, 'feed'), 180, 76)])))));
+copyFileSync(at('docs', 'social.jpg'), path.join(site, 'social.jpg'));
+const home = process.env.SITE_URL || 'https://aijacob.github.io/adrizz/';
 const about = `${ids.length} ad styles rendered in code, each in ${langs.length} languages and two sizes.`;
 const head = `<title>AdRizz style gallery</title>\n<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&display=swap">\n`;
 const body = readFileSync(at('scripts', 'gallery.html'), 'utf8').replace('__DATA__', () => JSON.stringify({ S, C, L }).replace(/</g, '\\u003c'));
-writeFileSync(path.join(site, 'index.html'), process.argv.includes('--fragment') ? head + body : `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="${about}">\n${head}</head><body>\n${body}\n</body></html>\n`);
+writeFileSync(path.join(site, 'index.html'), process.argv.includes('--fragment') ? head + body : `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="${about}"><meta property="og:type" content="website"><meta property="og:title" content="AdRizz: ad styles drawn in code"><meta property="og:description" content="${about}"><meta property="og:image" content="${home}social.jpg"><meta property="og:image:width" content="2560"><meta property="og:image:height" content="1280"><meta name="twitter:card" content="summary_large_image">\n${head}</head><body>\n${body}\n</body></html>\n`);
 
-if (process.argv.includes('--cover')) {
-  const pick = ['en', 'ar', 'ja', 'hi', 'en', 'ml', 'ko', 'fr', 'ru', 'es'], W = 400, H = 500, g = 16;
-  const tiles = await Promise.all(ids.slice(0, 10).map(async (i, n) => ({ input: await sharp(shot(i, pick[n], 'feed')).resize(W, H).toBuffer(), left: g + (n % 5) * (W + g), top: g + (n / 5 | 0) * (H + g) })));
-  mkdirSync(at('docs'), { recursive: true });
-  await sharp({ create: { width: 5 * (W + g) + g, height: 2 * (H + g) + g, channels: 3, background: '#fff' } }).composite(tiles).jpeg({ quality: 86, mozjpeg: true }).toFile(at('docs', 'cover.jpg'));
-}
 console.log(`Gallery of ${ids.length * langs.length * 2} ads in ${site}`);
