@@ -1,6 +1,6 @@
 {
   "name": "adrizz",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Ad styles your coding agent can render entirely in code, in 35 languages.",
   "type": "module",
   "license": "MIT",
