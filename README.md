@@ -124,7 +124,7 @@ Arabic · Bengali · Chinese · Dutch · English · Filipino · French · German
 
 ## Good to know
 
-- **Is it AI-generated art?** No. The styles are hand-built SVG and CSS. Your agent only writes the copy and picks the style.
+- **Is it AI-generated art?** No image model is involved. The styles are SVG and CSS code, built with AI coding tools. Your agent only writes the copy and picks the style.
 - **Do the same inputs give the same ad?** Yes, with the same version of AdRizz and its browser.
 - **Does it work for Reels?** No. Reels cover far more of the bottom of the screen than the story layout leaves clear.
 - **Can I use the ads commercially?** Yes, the code is MIT. The typefaces come from [Fontsource](https://fontsource.org) under their own open licences.
