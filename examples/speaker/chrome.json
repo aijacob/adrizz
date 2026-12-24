@@ -1,0 +1,16 @@
+{
+  "style": "y2k-chrome",
+  "art": "speaker.svg",
+  "en": {
+    "brand": "Old Port",
+    "headline": "Turn it\nback up",
+    "body": "A pocket speaker with a real volume knob.",
+    "cta": "Out 15 January"
+  },
+  "ar": {
+    "brand": "أولد بورت",
+    "headline": "ارفع\nالصوت",
+    "body": "سماعة جيب بمقبض صوت حقيقي.",
+    "cta": "متوفرة ١٥ يناير"
+  }
+}

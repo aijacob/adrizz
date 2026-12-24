@@ -21,6 +21,13 @@ test('your own picture works in every style that takes one', () => {
   writeFileSync(path.join(dir, 'box.svg'), '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400"><rect x="40" y="40" width="220" height="320" fill="#444"/><rect x="40" y="40" width="110" height="320" fill="#bbb"/></svg>');
   for (const id of ['y2k-chrome', 'loud-block', 'ramadan-night', 'plant-chat', 'riso-fruit', 'exploded-blueprint', 'front-page', 'till-receipt']) { const r = run('--brief', brief(id, {}, { art: 'box.svg' })); assert.equal(r.code, 0, id + '\n' + r.text); }
 });
+test('a picture stands on the floor, whatever empty space surrounds it', async () => {
+  const { default: sharp } = await import('sharp');
+  writeFileSync(path.join(dir, 'wide.svg'), '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="0 0 600 700"><rect x="100" y="150" width="400" height="200" fill="#123456"/></svg>');
+  const r = run('--brief', brief('plant-chat', {}, { art: 'wide.svg' }), '--size', 'feed'); assert.equal(r.code, 0, r.text);
+  const at = async top => [...(await sharp(path.join(dir, 'plant-chat.en.feed.png')).extract({ left: 845, top, width: 1, height: 1 }).removeAlpha().raw().toBuffer())];
+  assert.deepEqual(await at(1255), [18, 52, 86]); assert.notDeepEqual(await at(1040), [18, 52, 86]);
+});
 test('--scale 2 doubles the pixels', () => { assert.equal(run('--style', 'swiss-dial', '--lang', 'en', '--size', 'feed', '--scale', '2').code, 0); assert.deepEqual(png('swiss-dial.en.feed.png'), [2160, 2700]); });
 
 const fails = (name, file, say) => test(`catches ${name}`, () => { const r = run('--brief', file(), '--size', 'feed'); assert.equal(r.code, 1, r.text); assert.match(r.text, say); });

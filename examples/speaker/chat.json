@@ -1,0 +1,32 @@
+{
+  "style": "plant-chat",
+  "art": "speaker.svg",
+  "en": {
+    "brand": "Old Port",
+    "chat": [
+      [
+        "in",
+        "Hi. It’s your speaker."
+      ],
+      [
+        "in",
+        "I have a knob now."
+      ],
+      [
+        "out",
+        "a what"
+      ],
+      [
+        "in",
+        "You turn it. It gets loud."
+      ],
+      [
+        "out",
+        "finally"
+      ]
+    ],
+    "headline": "Volume you\ncan hold",
+    "body": "A pocket speaker with a real knob. No app to open first.",
+    "cta": "Hear it"
+  }
+}
