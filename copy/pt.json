@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minutos.\nE para.",
+    "body": "Um temporizador de mesa com um só botão. Sem app nem notificações.",
+    "note": "189 AED",
+    "cta": "Peça o seu",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "O jantar, item a item",
+    "items": [
+      [
+        "Decidir o que cozinhar",
+        "0 min"
+      ],
+      [
+        "Fila do supermercado",
+        "0 min"
+      ],
+      [
+        "Cortar",
+        "6 min"
+      ],
+      [
+        "Cozinhar",
+        "16 min"
+      ],
+      [
+        "Lavar a louça",
+        "não incl."
+      ]
+    ],
+    "total": [
+      "Total",
+      "22 min"
+    ],
+    "body": "Ingredientes medidos para dois, entregues até as 17h.",
+    "cta": "Peça a primeira caixa"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "O barulho\nvoltou",
+    "body": "Fones abertos. 40 horas com o estojo.",
+    "cta": "Chega em 15 de janeiro"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Receba.\nSem sumiço.",
+    "body": "envia a cobrança e depois os lembretes, por você.",
+    "doc": [
+      "Cobrança 014",
+      "3.200 AED"
+    ],
+    "stamp": "Paga",
+    "cta": "A primeira é grátis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Tudo começa\ncom uma tâmara",
+    "body": "Tâmaras Sukkari, embaladas à mão para o iftar.",
+    "cta": "Caixas de Ramadã desde 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Oi. É o fícus."
+      ],
+      [
+        "in",
+        "Aquele atrás da TV."
+      ],
+      [
+        "out",
+        "como você conseguiu meu número?"
+      ],
+      [
+        "in",
+        "Dia 11. Sem água."
+      ],
+      [
+        "out",
+        "tô indo"
+      ]
+    ],
+    "headline": "Sua planta\nmanda mensagem",
+    "body": "Um sensor de solo que avisa antes de as folhas caírem.",
+    "cta": "Conheça a Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Tem gosto\nde sol",
+    "body": "Refrigerante de laranja sanguínea. Fruta, água, bolhas.",
+    "cta": "Já na geladeira"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "O escritório\npode esperar",
+    "body": "Manhãs de caiaque com guia nas montanhas. De volta para o almoço.",
+    "cta": "Sábados, 6h"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Feito para\ndesmontar",
+    "body": "Seis peças. Todas podem ser trocadas.",
+    "items": [
+      "Tampa",
+      "Vedação de silicone",
+      "Anel vertedor",
+      "Parede interna",
+      "Corpo externo",
+      "Base"
+    ],
+    "cta": "Ver as peças"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Publicidade",
+    "masthead": "O Diário da Soneca",
+    "headline": "Homem dorme\noito horas",
+    "body": "Nada de rolar a tela depois da meia-noite, dizem os vizinhos. Fontes próximas ao travesseiro o descrevem como “descansado” e “simpático antes do café”.",
+    "side": [
+      "Despertador pensa em se aposentar",
+      "O café da esquina pergunta por onde ele anda.",
+      "Esta noite: escuro, com chance de sonhos."
+    ],
+    "cta": "Colchões Ghafwa. 100 noites para decidir."
+  }
+}

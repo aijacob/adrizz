@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minuter.\nSedan stopp.",
+    "body": "En bordstimer med en enda knapp. Ingen app, inga notiser.",
+    "note": "189 AED",
+    "cta": "Beställ nu",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Middagen, rad för rad",
+    "items": [
+      [
+        "Komma på vad vi ska äta",
+        "0 min"
+      ],
+      [
+        "Kön i butiken",
+        "0 min"
+      ],
+      [
+        "Hacka",
+        "6 min"
+      ],
+      [
+        "Laga mat",
+        "16 min"
+      ],
+      [
+        "Disken",
+        "ingår ej"
+      ]
+    ],
+    "total": [
+      "Summa",
+      "22 min"
+    ],
+    "body": "Uppmätta råvaror för två, levererade före kl. 17.",
+    "cta": "Beställ första lådan"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Högt är\ntillbaka",
+    "body": "Öppna hörlurar. 40 timmar med fodralet.",
+    "cta": "Släpps 15 januari"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Få betalt.\nInte bortförklaringar.",
+    "body": "skickar fakturan och sedan påminnelserna. Åt dig.",
+    "doc": [
+      "Faktura 014",
+      "3 200 AED"
+    ],
+    "stamp": "Betald",
+    "cta": "Den första är gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Det börjar med\nen dadel",
+    "body": "Sukkari-dadlar, handpackade för iftar.",
+    "cta": "Ramadanlådor från 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hej. Det är fikusen."
+      ],
+      [
+        "in",
+        "Den bakom tv:n."
+      ],
+      [
+        "out",
+        "hur fick du mitt nummer?"
+      ],
+      [
+        "in",
+        "Dag 11. Inget vatten."
+      ],
+      [
+        "out",
+        "på väg"
+      ]
+    ],
+    "headline": "Din växt\nsms:ar nu",
+    "body": "En jordsensor som hör av sig innan bladen faller.",
+    "cta": "Möt Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Smakar som\nsolsken",
+    "body": "Blodapelsinläsk. Frukt, vatten, bubblor.",
+    "cta": "Nu i kylen"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Kontoret\nkan vänta",
+    "body": "Guidade kajakmorgnar i bergen. Hemma till lunch.",
+    "cta": "Lördagar kl. 6"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Byggd för att\ntas isär",
+    "body": "Sex delar. Alla går att byta.",
+    "items": [
+      "Lock",
+      "Silikontätning",
+      "Hällring",
+      "Innervägg",
+      "Ytterhölje",
+      "Botten"
+    ],
+    "cta": "Se reservdelarna"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Annons",
+    "masthead": "Dagens Tupplur",
+    "headline": "Man sover\nåtta timmar",
+    "body": "Inget skrollande efter midnatt, uppger grannarna. Källor nära kudden beskriver honom som ”utvilad” och ”trevlig före kaffet”.",
+    "side": [
+      "Väckarklockan funderar på pension",
+      "Kaféet på hörnet undrar vart han tog vägen.",
+      "I natt: mörkt, risk för drömmar."
+    ],
+    "cta": "Ghafwa madrasser. 100 nätter att bestämma sig."
+  }
+}

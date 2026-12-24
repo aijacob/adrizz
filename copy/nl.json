@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minuten.\nDan stoppen.",
+    "body": "Een bureautimer met één knop. Geen app, geen meldingen.",
+    "note": "189 AED",
+    "cta": "Bestel nu",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Het avondeten, per post",
+    "items": [
+      [
+        "Bedenken wat we eten",
+        "0 min"
+      ],
+      [
+        "Rij in de supermarkt",
+        "0 min"
+      ],
+      [
+        "Snijden",
+        "6 min"
+      ],
+      [
+        "Koken",
+        "16 min"
+      ],
+      [
+        "De afwas",
+        "niet incl."
+      ]
+    ],
+    "total": [
+      "Totaal",
+      "22 min"
+    ],
+    "body": "Afgemeten ingrediënten voor twee, bezorgd vóór 17 uur.",
+    "cta": "Bestel je eerste box"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Hard is\nterug",
+    "body": "Open oordopjes. 40 uur met de case.",
+    "cta": "Vanaf 15 januari"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Betaald worden.\nGeen smoesjes.",
+    "body": "stuurt de factuur en daarna de herinneringen. Voor jou.",
+    "doc": [
+      "Factuur 014",
+      "3.200 AED"
+    ],
+    "stamp": "Betaald",
+    "cta": "De eerste is gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Het begint met\néén dadel",
+    "body": "Sukkari-dadels, met de hand verpakt voor de iftar.",
+    "cta": "Ramadanboxen vanaf 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hoi. Met de ficus."
+      ],
+      [
+        "in",
+        "Die achter de tv."
+      ],
+      [
+        "out",
+        "hoe kom je aan mijn nummer?"
+      ],
+      [
+        "in",
+        "Dag 11. Geen water."
+      ],
+      [
+        "out",
+        "ben onderweg"
+      ]
+    ],
+    "headline": "Je plant\nappt je nu",
+    "body": "Een bodemsensor die je waarschuwt voordat de bladeren vallen.",
+    "cta": "Maak kennis met Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Smaakt naar\nzon",
+    "body": "Bloedsinaasappelsoda. Fruit, water, bubbels.",
+    "cta": "Nu in de koeling"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Kantoor\nkan wachten",
+    "body": "Kajakochtenden met gids in de bergen. Terug voor de lunch.",
+    "cta": "Zaterdag, 6 uur"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Gemaakt om\nlos te halen",
+    "body": "Zes onderdelen. Allemaal vervangbaar.",
+    "items": [
+      "Deksel",
+      "Siliconen ring",
+      "Schenkring",
+      "Binnenwand",
+      "Buitenwand",
+      "Bodem"
+    ],
+    "cta": "Bekijk de onderdelen"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Advertentie",
+    "masthead": "Het Dutje",
+    "headline": "Man slaapt\nacht uur",
+    "body": "Niet gescrold na middernacht, melden de buren. Bronnen rond het kussen noemen hem “uitgerust” en “aardig vóór de koffie”.",
+    "side": [
+      "Wekker denkt aan pensioen",
+      "Het koffietentje vraagt waar hij blijft.",
+      "Vannacht: donker, kans op dromen."
+    ],
+    "cta": "Ghafwa-matrassen. 100 nachten om te beslissen."
+  }
+}

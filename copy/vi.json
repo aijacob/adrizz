@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 phút.\nRồi dừng.",
+    "body": "Đồng hồ hẹn giờ để bàn, một nút duy nhất. Không ứng dụng, không thông báo.",
+    "note": "189 AED",
+    "cta": "Đặt mua ngay",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Bữa tối, từng mục một",
+    "items": [
+      [
+        "Nghĩ xem nấu gì",
+        "0 phút"
+      ],
+      [
+        "Xếp hàng siêu thị",
+        "0 phút"
+      ],
+      [
+        "Thái",
+        "6 phút"
+      ],
+      [
+        "Nấu",
+        "16 phút"
+      ],
+      [
+        "Rửa bát",
+        "không gồm"
+      ]
+    ],
+    "total": [
+      "Tổng",
+      "22 phút"
+    ],
+    "body": "Nguyên liệu cân sẵn cho hai người, giao trước 17 giờ.",
+    "cta": "Đặt hộp đầu tiên"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Tiếng to\nđã trở lại",
+    "body": "Tai nghe dạng mở. 40 giờ kèm hộp sạc.",
+    "cta": "Ra mắt 15 tháng 1"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Tiền về.\nKhông khất lần.",
+    "body": "gửi hóa đơn, rồi nhắc nợ thay bạn.",
+    "doc": [
+      "Hóa đơn 014",
+      "3.200 AED"
+    ],
+    "stamp": "Đã trả",
+    "cta": "Hóa đơn đầu miễn phí"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Bắt đầu từ\nmột quả chà là",
+    "body": "Chà là Sukkari, đóng hộp thủ công cho bữa iftar.",
+    "cta": "Hộp Ramadan từ 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Chào. Cây si đây."
+      ],
+      [
+        "in",
+        "Cây sau cái tivi ấy."
+      ],
+      [
+        "out",
+        "sao có số của tôi?"
+      ],
+      [
+        "in",
+        "Ngày 11. Không nước."
+      ],
+      [
+        "out",
+        "đang tới"
+      ]
+    ],
+    "headline": "Cây của bạn\nbiết nhắn tin",
+    "body": "Cảm biến đất báo cho bạn trước khi lá rụng.",
+    "cta": "Làm quen Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Vị của\nngày nắng",
+    "body": "Soda cam đỏ. Trái cây, nước, bọt khí.",
+    "cta": "Đã có trong tủ lạnh"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Văn phòng\ncứ đợi đã",
+    "body": "Sáng chèo kayak giữa núi cùng hướng dẫn viên. Về trước bữa trưa.",
+    "cta": "Thứ Bảy, 6 giờ sáng"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Làm ra\nđể tháo rời",
+    "body": "Sáu bộ phận. Cái nào cũng thay được.",
+    "items": [
+      "Nắp",
+      "Gioăng silicon",
+      "Vòng rót",
+      "Thành trong",
+      "Vỏ ngoài",
+      "Đế"
+    ],
+    "cta": "Xem phụ tùng"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Quảng cáo",
+    "masthead": "Nhật Báo Ngủ",
+    "headline": "Người đàn ông\nngủ tám tiếng",
+    "body": "Không lướt điện thoại sau nửa đêm, hàng xóm cho biết. Nguồn tin thân cận với chiếc gối tả anh “tỉnh táo” và “dễ mến trước cà phê”.",
+    "side": [
+      "Đồng hồ báo thức tính nghỉ hưu",
+      "Quán cà phê hỏi anh đi đâu rồi.",
+      "Đêm nay: tối, có thể có mơ."
+    ],
+    "cta": "Nệm Ghafwa. 100 đêm để quyết định."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minutos.\nY paras.",
+    "body": "Un temporizador de mesa con un solo botón. Sin app ni notificaciones.",
+    "note": "189 AED",
+    "cta": "Pídelo ya",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "La cena, desglosada",
+    "items": [
+      [
+        "Decidir qué cocinar",
+        "0 min"
+      ],
+      [
+        "Cola del súper",
+        "0 min"
+      ],
+      [
+        "Cortar",
+        "6 min"
+      ],
+      [
+        "Cocinar",
+        "16 min"
+      ],
+      [
+        "Fregar los platos",
+        "no incl."
+      ]
+    ],
+    "total": [
+      "Total",
+      "22 min"
+    ],
+    "body": "Ingredientes medidos para dos, en casa antes de las 17 h.",
+    "cta": "Pide tu primera caja"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Vuelve\nel ruido",
+    "body": "Auriculares abiertos. 40 h con el estuche.",
+    "cta": "Sale el 15 de enero"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Cobra.\nSin ghosting.",
+    "body": "envía la factura y luego los recordatorios, por ti.",
+    "doc": [
+      "Factura 014",
+      "3.200 AED"
+    ],
+    "stamp": "Pagada",
+    "cta": "La primera es gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Todo empieza\ncon un dátil",
+    "body": "Dátiles Sukkari, envasados a mano para el iftar.",
+    "cta": "Cajas de Ramadán desde 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hola. Soy el ficus."
+      ],
+      [
+        "in",
+        "El de detrás de la tele."
+      ],
+      [
+        "out",
+        "¿de dónde sacaste mi número?"
+      ],
+      [
+        "in",
+        "Día 11. Sin agua."
+      ],
+      [
+        "out",
+        "voy para allá"
+      ]
+    ],
+    "headline": "Tu planta\nya te escribe",
+    "body": "Un sensor de tierra que te avisa antes de que caigan las hojas.",
+    "cta": "Conoce Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Sabe a día\nde sol",
+    "body": "Refresco de naranja sanguina. Fruta, agua, burbujas.",
+    "cta": "Ya en la nevera"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "La oficina\npuede esperar",
+    "body": "Mañanas de kayak con guía en la montaña. De vuelta para comer.",
+    "cta": "Sábados, 6:00"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Hecho para\ndesmontarse",
+    "body": "Seis piezas. Todas se pueden cambiar.",
+    "items": [
+      "Tapa",
+      "Junta de silicona",
+      "Aro vertedor",
+      "Pared interior",
+      "Carcasa exterior",
+      "Base"
+    ],
+    "cta": "Ver los recambios"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Publicidad",
+    "masthead": "La Siesta Diaria",
+    "headline": "Un hombre duerme\nocho horas",
+    "body": "Ningún scroll tras la medianoche, dicen los vecinos. Fuentes cercanas a la almohada lo ven «descansado» y «amable antes del café».",
+    "side": [
+      "El despertador piensa en jubilarse",
+      "El bar de abajo pregunta dónde se ha metido.",
+      "Esta noche: oscuro, con posibles sueños."
+    ],
+    "cta": "Colchones Ghafwa. 100 noches para decidir."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "Dakika 25.\nKisha simama.",
+    "body": "Kipima muda cha mezani chenye kitufe kimoja. Hakuna app wala arifa.",
+    "note": "AED 189",
+    "cta": "Agiza sasa",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Chakula cha leo, kwa hesabu",
+    "items": [
+      [
+        "Kuwaza nipike nini",
+        "dk 0"
+      ],
+      [
+        "Foleni ya dukani",
+        "dk 0"
+      ],
+      [
+        "Kukata",
+        "dk 6"
+      ],
+      [
+        "Kupika",
+        "dk 16"
+      ],
+      [
+        "Kuosha vyombo",
+        "haimo"
+      ]
+    ],
+    "total": [
+      "Jumla",
+      "dk 22"
+    ],
+    "body": "Viungo vilivyopimwa kwa watu wawili, kabla ya saa 11 jioni.",
+    "cta": "Agiza boksi la kwanza"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Kelele\nzimerudi",
+    "body": "Earbuds za wazi. Saa 40 pamoja na kasha.",
+    "cta": "Kuanzia 15 Januari"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Lipwa.\nBila visingizio.",
+    "body": "hutuma ankara, kisha vikumbusho, kwa niaba yako.",
+    "doc": [
+      "Ankara 014",
+      "AED 3,200"
+    ],
+    "stamp": "Imelipwa",
+    "cta": "Ankara ya kwanza bure"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Huanza na\ntende moja",
+    "body": "Tende za Sukkari, zimepakiwa kwa mkono kwa ajili ya iftari.",
+    "cta": "Maboksi ya Ramadhani kuanzia AED 95"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Habari. Ni mimi, mkuyu."
+      ],
+      [
+        "in",
+        "Yule nyuma ya TV."
+      ],
+      [
+        "out",
+        "umepata wapi namba yangu?"
+      ],
+      [
+        "in",
+        "Siku ya 11. Hakuna maji."
+      ],
+      [
+        "out",
+        "nakuja"
+      ]
+    ],
+    "headline": "Mmea wako\nsasa unatuma ujumbe",
+    "body": "Kihisi cha udongo kinachokujulisha kabla majani hayajaanguka.",
+    "cta": "Kutana na Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Ladha ya\njua",
+    "body": "Soda ya chungwa jekundu. Tunda, maji, povu.",
+    "cta": "Sasa kwenye friji"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Ofisi\ninaweza kungoja",
+    "body": "Asubuhi za kayak milimani na mwongozaji. Unarudi kabla ya mchana.",
+    "cta": "Jumamosi, saa 12 asubuhi"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Kimeundwa\nkufunguliwa",
+    "body": "Sehemu sita. Kila moja hubadilishika.",
+    "items": [
+      "Kifuniko",
+      "Mpira wa silikoni",
+      "Pete ya kumimina",
+      "Ukuta wa ndani",
+      "Ganda la nje",
+      "Kitako"
+    ],
+    "cta": "Tazama vipuri"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Tangazo",
+    "masthead": "Usingizi wa Leo",
+    "headline": "Mtu alala\nmasaa nane",
+    "body": "Hakuna kuperuzi baada ya usiku wa manane, wasema majirani. Vyanzo karibu na mto vyasema ni “mchangamfu kabla ya kahawa”.",
+    "side": [
+      "Saa ya kengele yawaza kustaafu",
+      "Mkahawa wa jirani wauliza, yuko wapi?",
+      "Usiku wa leo: giza, huenda ndoto."
+    ],
+    "cta": "Magodoro ya Ghafwa. Usiku 100 wa kuamua."
+  }
+}

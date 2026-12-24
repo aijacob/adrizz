@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minut.\nI stop.",
+    "body": "Minutnik na biurko z jednym przyciskiem. Bez aplikacji i powiadomień.",
+    "note": "189 AED",
+    "cta": "Zamów teraz",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Kolacja, punkt po punkcie",
+    "items": [
+      [
+        "Co dziś ugotować",
+        "0 min"
+      ],
+      [
+        "Kolejka w sklepie",
+        "0 min"
+      ],
+      [
+        "Krojenie",
+        "6 min"
+      ],
+      [
+        "Gotowanie",
+        "16 min"
+      ],
+      [
+        "Zmywanie",
+        "nie wliczono"
+      ]
+    ],
+    "total": [
+      "Razem",
+      "22 min"
+    ],
+    "body": "Odmierzone składniki dla dwojga, dostawa przed 17.",
+    "cta": "Zamów pierwsze pudełko"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Głośno\nznów wraca",
+    "body": "Otwarte słuchawki. 40 godzin z etui.",
+    "cta": "Premiera 15 stycznia"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Kasa jest.\nWymówek brak.",
+    "body": "wysyła fakturę, a potem przypomnienia. Za ciebie.",
+    "doc": [
+      "Faktura 014",
+      "3 200 AED"
+    ],
+    "stamp": "Opłacona",
+    "cta": "Pierwsza gratis"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Zaczyna się\nod daktyla",
+    "body": "Daktyle Sukkari, pakowane ręcznie na iftar.",
+    "cta": "Pudełka na ramadan od 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Hej. Tu fikus."
+      ],
+      [
+        "in",
+        "Ten za telewizorem."
+      ],
+      [
+        "out",
+        "skąd masz mój numer?"
+      ],
+      [
+        "in",
+        "Dzień 11. Brak wody."
+      ],
+      [
+        "out",
+        "już idę"
+      ]
+    ],
+    "headline": "Twoja roślina\nteraz pisze",
+    "body": "Czujnik gleby, który da znać, zanim opadną liście.",
+    "cta": "Poznaj Nabtę"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Smakuje jak\nsłońce",
+    "body": "Napój z czerwonej pomarańczy. Owoce, woda, bąbelki.",
+    "cta": "Już w lodówkach"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Biuro\npoczeka",
+    "body": "Poranne kajaki z przewodnikiem w górach. Powrót przed obiadem.",
+    "cta": "Soboty, 6:00"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Stworzony\ndo rozbierania",
+    "body": "Sześć części. Każdą da się wymienić.",
+    "items": [
+      "Pokrywka",
+      "Uszczelka",
+      "Pierścień",
+      "Ścianka wewnętrzna",
+      "Obudowa",
+      "Dno"
+    ],
+    "cta": "Zobacz części"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Reklama",
+    "masthead": "Codzienna Drzemka",
+    "headline": "Mężczyzna spał\nosiem godzin",
+    "body": "Po północy zero scrollowania, mówią sąsiedzi. Źródła bliskie poduszce opisują go jako „wypoczętego” i „miłego przed kawą”.",
+    "side": [
+      "Budzik myśli o emeryturze",
+      "Kawiarnia na rogu pyta, gdzie zniknął.",
+      "W nocy: ciemno, możliwe sny."
+    ],
+    "cta": "Materace Ghafwa. 100 nocy na decyzję."
+  }
+}

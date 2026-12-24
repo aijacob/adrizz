@@ -1,0 +1,132 @@
+{
+  "swiss-dial": {
+    "brand": "Takt",
+    "headline": "25 minutes.\nPuis stop.",
+    "body": "Un minuteur de bureau, un seul bouton. Ni appli, ni notifications.",
+    "note": "189 AED",
+    "cta": "Commander",
+    "minutes": 25
+  },
+  "till-receipt": {
+    "brand": "Sufra",
+    "headline": "Ce soir, en détail",
+    "items": [
+      [
+        "Choisir quoi cuisiner",
+        "0 min"
+      ],
+      [
+        "File au supermarché",
+        "0 min"
+      ],
+      [
+        "Découpe",
+        "6 min"
+      ],
+      [
+        "Cuisson",
+        "16 min"
+      ],
+      [
+        "Faire la vaisselle",
+        "non inclus"
+      ]
+    ],
+    "total": [
+      "Total",
+      "22 min"
+    ],
+    "body": "Des ingrédients dosés pour deux, livrés avant 17 h.",
+    "cta": "Ma première box"
+  },
+  "y2k-chrome": {
+    "brand": "Blip",
+    "headline": "Le gros son\nrevient",
+    "body": "Écouteurs ouverts. 40 h avec le boîtier.",
+    "cta": "Sortie le 15 janvier"
+  },
+  "loud-block": {
+    "brand": "Plonket",
+    "headline": "Soyez payé.\nPas ghosté.",
+    "body": "envoie la facture, puis les relances, à votre place.",
+    "doc": [
+      "Facture 014",
+      "3 200 AED"
+    ],
+    "stamp": "Payée",
+    "cta": "Première facture gratuite"
+  },
+  "ramadan-night": {
+    "brand": "Tamrooz",
+    "headline": "Tout commence\npar une datte",
+    "body": "Dattes Sukkari, emballées à la main pour l’iftar.",
+    "cta": "Coffrets Ramadan dès 95 AED"
+  },
+  "plant-chat": {
+    "brand": "Nabta",
+    "chat": [
+      [
+        "in",
+        "Salut. C’est le ficus."
+      ],
+      [
+        "in",
+        "Celui derrière la télé."
+      ],
+      [
+        "out",
+        "tu as eu mon numéro comment ?"
+      ],
+      [
+        "in",
+        "Jour 11. Pas d’eau."
+      ],
+      [
+        "out",
+        "j’arrive"
+      ]
+    ],
+    "headline": "Votre plante\nvous écrit",
+    "body": "Un capteur de terre qui vous prévient avant que les feuilles tombent.",
+    "cta": "Découvrir Nabta"
+  },
+  "riso-fruit": {
+    "brand": "Naranj",
+    "headline": "Un goût\nde soleil",
+    "body": "Soda à l’orange sanguine. Fruit, eau, bulles.",
+    "cta": "Au rayon frais"
+  },
+  "travel-poster": {
+    "brand": "Wadi Weekends",
+    "headline": "Le bureau\nattendra",
+    "body": "Matinées kayak guidées en montagne. De retour pour midi.",
+    "cta": "Le samedi, 6 h"
+  },
+  "exploded-blueprint": {
+    "brand": "Flaskwell",
+    "headline": "Fait pour\nêtre démonté",
+    "body": "Six pièces. Toutes remplaçables.",
+    "items": [
+      "Couvercle",
+      "Joint silicone",
+      "Bague verseuse",
+      "Paroi interne",
+      "Coque externe",
+      "Base"
+    ],
+    "cta": "Voir les pièces"
+  },
+  "front-page": {
+    "brand": "Ghafwa",
+    "label": "Publicité",
+    "masthead": "Le Petit Somme",
+    "headline": "Un homme dort\nhuit heures",
+    "body": "Aucun scroll signalé après minuit. Des sources proches de l’oreiller le disent « reposé » et « aimable avant le café ».",
+    "side": [
+      "Le réveil songe à la retraite",
+      "Le café du coin se demande où il est passé.",
+      "Cette nuit : sombre, rêves probables."
+    ],
+    "cta": "Matelas Ghafwa. 100 nuits pour décider."
+  }
+}
