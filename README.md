@@ -8,7 +8,7 @@ Give your coding agent a product link. Get finished feed and story ads in ten st
 
 [![Test](https://github.com/aijacob/adrizz/actions/workflows/test.yml/badge.svg)](https://github.com/aijacob/adrizz/actions/workflows/test.yml)
 [![npm](https://img.shields.io/npm/v/adrizz?color=0b0b0b)](https://www.npmjs.com/package/adrizz)
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-0b0b0b)](LICENSE)
+[![Licence: Apache 2.0](https://img.shields.io/badge/licence-Apache_2.0-0b0b0b)](LICENSE)
 
 <a href="https://aijacob.github.io/adrizz/"><img src="docs/languages.webp" alt="Four AdRizz ads side by side, changing together through 14 languages including Arabic, Malayalam, Japanese, Hindi and Korean" width="100%"></a>
 
@@ -127,7 +127,7 @@ Arabic · Bengali · Chinese · Dutch · English · Filipino · French · German
 - **Is it AI-generated art?** No image model is involved. The styles are SVG and CSS code, built with AI coding tools. Your agent only writes the copy and picks the style.
 - **Do the same inputs give the same ad?** Yes, with the same version of AdRizz and its browser.
 - **Does it work for Reels?** No. Reels cover far more of the bottom of the screen than the story layout leaves clear.
-- **Can I use the ads commercially?** Yes, the code is MIT. The typefaces come from [Fontsource](https://fontsource.org) under their own open licences.
+- **Can I use the ads commercially?** Yes, the code is Apache 2.0. The typefaces come from [Fontsource](https://fontsource.org) under their own open licences.
 - **Are the brands real?** The demo brands, prices and news stories are invented.
 
 ## Add to it
@@ -144,4 +144,10 @@ npm test
 
 ---
 
-MIT, by [Athul Iyju Jacob](https://github.com/aijacob)
+Apache 2.0, by [Athul Iyju Jacob](https://github.com/aijacob)
+
+**Using AdRizz in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/adrizz/blob/main/NOTICE) file with it, as the licence asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with AdRizz](https://img.shields.io/badge/made_with-AdRizz-0b0b0b)](https://github.com/aijacob/adrizz)
+```

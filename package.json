@@ -3,7 +3,7 @@
   "version": "0.3.1",
   "description": "Ad styles your coding agent can render entirely in code, in 35 languages.",
   "type": "module",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Athul Iyju Jacob",
   "repository": {
     "type": "git",
@@ -31,7 +31,8 @@
     "styles",
     "copy",
     "examples",
-    "SKILL.md"
+    "SKILL.md",
+    "NOTICE"
   ],
   "scripts": {
     "render": "node render.mjs",
